@@ -1,0 +1,18 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Anna's Darkroom</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Sun, 27 Dec 2026 03:49:07 -0800</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/alecramos-sudo/anna-darkroom-releases/releases/download/v1.0.0-1/Annas-Darkroom-1.0.0.zip" length="7643900" type="application/octet-stream" sparkle:edSignature="vnZih1wHKitGPG5JM7+5Tgmp3J+CSdrxutrGV2hPbYZ7ZD26Fx3zvErDh0QB0KGRnAHhcpjmo2q2wb5e+yNLBg=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 41Vv1E+f4cscUB/vlbKLKMOl58WeatdFVi8OucWtwaGs9rNlH7ZKpP9oBjdEY75S7of1Ii2vSu9h+RNPvy25Dg==
+length: 1076
+-->
